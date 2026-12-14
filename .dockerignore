@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.git/
+.venv/
+venv/
+.env
+users.db
+uploads/

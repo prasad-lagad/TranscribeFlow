@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: transcribeflow-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /login
+    envVars:
+      - key: DATA_DIR
+        value: /tmp/transcribeflow-data
+      - key: SECRET_KEY
+        generateValue: true
